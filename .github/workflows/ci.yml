@@ -85,7 +85,7 @@ jobs:
         shell: powershell
 
       - name: PowerShell Module Cache
-        uses: potatoqualitee/psmodulecache@v6.3
+        uses: potatoqualitee/psmodulecache@v6.4
         with:
           modules-to-cache: Pester:6.1.0, Az.Network, Az.Accounts
           shell: powershell
